@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="assignment.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Manish Mahata</h1>
+        <p>Student | Future Web Developer</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to My Profile</h2>
+            <img src="profile.jpeg" alt="My profile photo">
+            <p>Hello! I am Manish, a first year B.Tech student at KIIT University.</p>
+            <p>I am currently learning HTML and CSS.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am interested in technology, coding and web development.</p>
+            <p>I enjoy cricket, football, photography and exploring new things.</p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C Programming</li>
+                <li>Python</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" pattern="[0-9]{10}"
+                placeholder="10 digit phone number">
+
+                <label for="message">Message:</label>
+                <textarea id="message" placeholder="Write your message"
+                minlength="10" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p> My Personal Profile</p>
+    </footer>
+
+</body>
+</html>
